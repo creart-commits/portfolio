@@ -355,13 +355,14 @@
   $$('[data-underline-link]').forEach(function (holder) {
     var line = $('.v2-underline', holder);
     if (!line) return;
+    gsap.set(line, { xPercent: -101 });
     holder.addEventListener('mouseenter', function () {
       gsap.killTweensOf(line);
-      gsap.fromTo(line, { xPercent: -101 }, { xPercent: 0, duration: 0.55, ease: 'power2.out' });
+      gsap.fromTo(line, { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: 'power3.out' });
     });
     holder.addEventListener('mouseleave', function () {
       gsap.killTweensOf(line);
-      gsap.to(line, { xPercent: 101, duration: 0.5, ease: 'power2.in', onComplete: function () { gsap.set(line, { xPercent: -101 }); } });
+      gsap.to(line, { xPercent: 101, duration: 0.45, ease: 'power2.in', onComplete: function () { gsap.set(line, { xPercent: -101 }); } });
     });
   });
 

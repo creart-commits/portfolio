@@ -9,7 +9,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '5'
+VER = '6'
 
 BRAND_SVG = (
     '<span class="v2-brand-mark" aria-hidden="true">'

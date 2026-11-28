@@ -6,6 +6,25 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
+  /* ---------- Theme Toggle (Dark / Light) ---------- */
+  var themeBtn = $('[data-theme-toggle]');
+  function syncTheme() {
+    var light = doc.dataset.theme === 'light';
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      themeBtn.textContent = light ? 'Light' : 'Dark';
+    }
+  }
+  syncTheme();
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = doc.dataset.theme === 'light' ? 'dark' : 'light';
+      doc.dataset.theme = next;
+      try { localStorage.setItem('v2-theme', next); } catch (e) {}
+      syncTheme();
+    });
+  }
+
   /* ---------- Lenis + ScrollTrigger ---------- */
   var lenis = null;
   var hasGsap = typeof window.gsap !== 'undefined';

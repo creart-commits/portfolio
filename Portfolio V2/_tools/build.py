@@ -9,7 +9,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '4'
+VER = '5'
 
 BRAND_SVG = (
     '<span class="v2-brand-mark" aria-hidden="true">'
@@ -120,13 +120,14 @@ def shell(r, title, desc, nav_key, body):
         return f'<a href="{r}{href}"{cur}>{label}</a>'
 
     return f'''<!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="dark light">
+  <script>(function(){{try{{var t=localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap">
@@ -145,6 +146,7 @@ def shell(r, title, desc, nav_key, body):
         {nav_link('contact/', 'Contact', 'contact')}
       </nav>
       <div class="v2-head-actions">
+        <button class="v2-theme-btn" type="button" data-theme-toggle aria-pressed="false">Dark</button>
         <a class="mod-btn mod-btn--sm v2-head-cta" href="{r}contact/">Get in Touch {ARROW_SVG}</a>
         <button class="v2-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
           <span class="v2-burger-box" aria-hidden="true">

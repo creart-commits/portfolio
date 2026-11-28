@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact · Ahad Uddin · Portfolio V2</title>
+  <meta name="description" content="Contact Ahad Uddin for Design Engineering and AI tooling builds.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=4">
+</head>
+<body>
+  <div class="v2-grain" aria-hidden="true"></div>
+  <header class="v2-head" data-head>
+    <div class="wrap v2-head-in">
+      <a class="v2-brand" href="../"><span class="v2-brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L8 3l5 10M5.2 9.5h5.6"/></svg></span>Ahad Uddin</a>
+      <nav class="v2-nav" aria-label="Primary">
+        <a href="../">Home</a>
+        <a href="../work/">Work</a>
+        <a href="../about/">About</a>
+        <a href="../contact/" aria-current="page">Contact</a>
+      </nav>
+      <div class="v2-head-actions">
+        <a class="mod-btn mod-btn--sm v2-head-cta" href="../contact/">Get in Touch <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
+        <button class="v2-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
+          <span class="v2-burger-box" aria-hidden="true">
+            <span class="v2-mline _t"></span>
+            <span class="v2-mline _m"></span>
+            <span class="v2-mline _b"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="v2-drawer" data-drawer hidden>
+    <a href="../">Home</a>
+    <a href="../work/">Work (20)</a>
+    <a href="../about/">About</a>
+    <a href="../contact/">Contact</a>
+  </div>
+
+  <main>
+    <section class="v2-contact-sec">
+      <div class="wrap v2-contact-grid">
+        <div class="v2-contact-sticky">
+          <span class="v2-eyebrow" data-load>Get in Touch</span>
+          <h1 class="v2-h1" data-load>We Would Love to Hear From You</h1>
+          <p class="v2-sec-s" data-load style="text-align:left;margin-top:8px">Available for Design Engineer roles, custom AI workflow tooling, and Figma plugin systems.</p>
+          <div class="v2-email-holder" data-underline-link data-load style="margin-top:14px">
+            <a class="v2-email-link" style="font-size:clamp(1.25rem,2.4vw,1.9rem)" href="mailto:hello@ahaduddin.com">hello@ahaduddin.com</a>
+            <div class="v2-underline" aria-hidden="true"></div>
+          </div>
+          <div class="mono" data-load style="font-size:12.5px;color:var(--faint);display:flex;flex-direction:column;gap:4px;margin-top:8px">
+            <span>Lamka, Manipur &middot; 24.33&deg; N, 93.70&deg; E</span>
+            <span>Pune, India &middot; 18.52&deg; N, 73.86&deg; E</span>
+            <span data-ist-clock>Lamka / Pune &middot; IST</span>
+          </div>
+        </div>
+
+        <div class="v2-form-card" data-load>
+          <form data-contact-form style="display:flex;flex-direction:column;gap:18px">
+            <div class="v2-field">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="v2-field">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="email" type="email" placeholder="you@company.com" required>
+            </div>
+            <div class="v2-field">
+              <label for="c-scope">What are we building?</label>
+              <select id="c-scope" name="scope">
+                <option value="Design Engineer Role">Design Engineer Role</option>
+                <option value="AI & Internal Tooling">AI &amp; Internal Tooling</option>
+                <option value="Figma Plugin">Figma Plugin</option>
+                <option value="Brand & Web Launch">Brand &amp; Web Launch</option>
+              </select>
+            </div>
+            <div class="v2-field">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" name="message" rows="5" placeholder="Tell me about the bottleneck or project..." required></textarea>
+            </div>
+            <div>
+              <button class="mod-btn" type="submit">Send Message <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></button>
+            </div>
+          </form>
+          <div class="v2-form-ok" data-form-ok hidden>
+            <span class="v2-eyebrow" style="margin-bottom:0">Message Received</span>
+            <h3 style="font-size:22px;font-weight:500">Thanks for reaching out.</h3>
+            <p style="font-size:14px;color:var(--muted)">Your note is logged. You can also reach me directly at <a href="mailto:hello@ahaduddin.com" style="color:var(--primary)">hello@ahaduddin.com</a>.</p>
+            <div><button class="mod-btn-sec" type="button" data-form-reset>Send Another</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="v2-foot">
+    <div class="wrap">
+      <div class="v2-foot-top">
+        <span class="v2-eyebrow">Available for Design Engineering &amp; AI Tooling</span>
+        <div class="v2-email-holder" data-underline-link>
+          <a class="v2-email-link" href="../contact/">hello@ahaduddin.com</a>
+          <div class="v2-underline" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="v2-foot-grid">
+        <div class="v2-foot-col">
+          <h4>Ahad Uddin</h4>
+          <p style="color:var(--muted);font-size:14px;max-width:34ch;">Design Engineer from Lamka, Manipur (24.33&deg; N), based in Pune, India (18.52&deg; N). Building AI workflows, Figma plugins, and brand systems.</p>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../work/">Work (20)</a></li>
+            <li><a href="../about/">About</a></li>
+            <li><a href="../contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Featured Work</h4>
+          <ul>
+            <li><a href="../work/content-localizer/">Content Localizer</a></li>
+            <li><a href="../work/r1/">R1 AI Copilot</a></li>
+            <li><a href="../work/aplus-compliance-checker/">A+ Compliance Checker</a></li>
+            <li><a href="../work/khodoi/">khodoi</a></li>
+          </ul>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Coordinates</h4>
+          <ul>
+            <li><span class="mono">Lamka &middot; 2,950 ft</span></li>
+            <li><span class="mono">Pune &middot; 1,840 ft</span></li>
+            <li><span class="mono" data-ist-clock>Lamka / Pune &middot; IST</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="v2-foot-bot">
+        <span>&copy; 2026 Ahad Uddin &middot; Design Engineer</span>
+        <span class="mono">Portfolio V2</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/vendor/gsap.min.js"></script>
+  <script src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../js/vendor/lenis.min.js"></script>
+  <script src="../js/main.js?v=4"></script>
+</body>
+</html>
